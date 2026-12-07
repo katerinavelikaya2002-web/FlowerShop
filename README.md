@@ -22,3 +22,16 @@
 ## Репозиторий
 
 FlowerShop
+│
+├── docs
+│   ├── Отчет_КТ1.docx
+│   ├── Отчет_КТ2.docx
+│   ├── EventStorming.docx
+│   └── Требования.docx
+│
+├── src
+│   └── main.cpp
+│
+├── README.md
+│
+└── .gitignore
